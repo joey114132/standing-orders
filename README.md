@@ -1,6 +1,10 @@
 # standing-orders
 
-A Claude Code plugin that stops you from having to say the same thing twice.
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Claude Code plugin](https://img.shields.io/badge/Claude%20Code-plugin-D97757)](#install)
+[![GitHub stars](https://img.shields.io/github/stars/joey114132/standing-orders?style=flat)](https://github.com/joey114132/standing-orders/stargazers)
+
+A Claude Code plugin that keeps your project decisions in front of Claude across new sessions and after context compaction, so you stop repeating "I already told you".
 
 [한국어](README.ko.md)
 
@@ -8,8 +12,10 @@ You tell Claude "deploy to staging only" on Monday. On Thursday, in a new sessio
 compacted, Claude plans a production deploy, and you type "I already told you". By the time the plan was written, the
 instruction had dropped out of the context.
 
-standing-orders keeps what you decided about a project in one short file, in your own words, and a hook puts that file
-back in front of Claude whenever the project comes up and again after every compaction.
+standing-orders keeps what you decided about a project in one short file, in your own words. A hook loads a project's file when a prompt matches one of its keywords or you are working under one of its configured paths. It reloads the active orders after compaction.
+
+It supplies context and does not enforce anything: Claude can still ignore an order, and the injected text goes to the model provider like the rest of your prompt.
+To try it, jump to [Try it in two minutes](#try-it-in-two-minutes). Star this repo if you found it useful.
 
 ## What you get
 
