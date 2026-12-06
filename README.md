@@ -12,12 +12,10 @@ You tell Claude "deploy to staging only" on Monday. On Thursday, in a new sessio
 compacted, Claude plans a production deploy, and you type "I already told you". By the time the plan was written, the
 instruction had dropped out of the context.
 
-standing-orders keeps what you decided about a project in one short file, in your own words. A hook puts that file
-back in front of Claude when your prompt contains one of the project's keywords or you start in its folder, and again after every compaction.
-A `CLAUDE.md` loads in full for every task. This file loads only for the project it belongs to.
+standing-orders keeps what you decided about a project in one short file, in your own words. A hook loads a project's file when a prompt matches one of its keywords or you are working under one of its configured paths. It reloads the active orders after compaction.
 
 It supplies context and does not enforce anything: Claude can still ignore an order, and the injected text goes to the model provider like the rest of your prompt.
-To try it, jump to [Try it in two minutes](#try-it-in-two-minutes). If it saves you a repeat, a star helps other people find it.
+To try it, jump to [Try it in two minutes](#try-it-in-two-minutes). Star this repo if you found it useful.
 
 ## What you get
 
